@@ -1,4 +1,4 @@
-# 电源与刷新助手 · 简体中文分支
+# 电源刷新（Easy Power Refresh）· 简体中文分支
 
 > 本仓库是上游 [ONElua/Easy-Power-Refresh](https://github.com/ONElua/Easy-Power-Refresh) 的**下游汉化分支**，默认分支 `main`。
 > 菜单、弹窗、提示全部译为简体中文，内置 CJK 字库解决中文显示；功能与上游一致，自带可直接安装的成品 VPK。
