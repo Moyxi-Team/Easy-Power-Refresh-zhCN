@@ -1,0 +1,49 @@
+--Texts
+strings = {
+
+--Options Menu
+restart = "重启 PSVita",
+shutdown = "关闭 PSVita",
+refreshdb = "更新数据库",
+reloadconfig = "重载配置.txt",
+usb = "USB 连接模式",
+nonmpdrm = "NoNpDrm 游戏",
+filesexport = "导出多媒体文件",
+exit = "退出",
+
+--MessageBox
+configreload = "\nTaiHen 配置成功！",
+configreload2 = "\n将重新加载 TaiHen 配置",
+confirmdb = "\n确定要更新数据库吗？\n\n这对 PSM 游戏有用",
+updatedb = "\n你的 PSVita 将重启...\n\n按 X 继续！！！",
+nogames = "\n未找到 NoNpDrm 游戏",
+
+install = "正在安装...",
+notinstalled = "\n游戏未安装：",
+gamesinst = "\n已安装游戏总数：",
+gamefind = "\n检测到游戏：",
+
+------------	USB 		---------------------------------------------------------------------------------
+usb = "USB 连接模式",
+connectusb = "请连接 USB 数据线",
+usbconnection = "USB 连接已启用",
+cancel = "取消",
+cancelusb = "已禁用",
+usbmode = "选择 USB 连接模式",
+usbfail = "\n错误... 连接失败",
+sd2vita = "SD2Vita",
+memcard = "记忆卡",
+gamecard = "游戏卡带",
+
+------------	EXPORT		----------------------------
+fileexport = "正在导出文件：\n\n",
+confirm = "\n要导出所有多媒体文件吗？\n\n来自 >Multimedia< 文件夹？",
+wait = "\n请稍候...",
+nofile = "\n未找到文件，请将多媒体文件\n\n放入 >ux0:Multimedia< 文件夹",
+export = "\n导出完成，请打开 音乐/照片/视频\n\n应用读取文件！",
+mp3s = "\n音乐文件：",
+imgs = "\n图片文件：",
+mp4s = "\n视频文件：",
+fail = "错误",
+
+}
